@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service – VoxCraft AI</title>
+  <meta name="description" content="VoxCraft AI Terms of Service. Please read before using our text-to-speech tool." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .page-content { max-width: 760px; margin: 60px auto; padding: 0 20px 80px; }
+    .page-content h1 { font-family: var(--font-display); font-size: 2.2rem; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 8px; }
+    .page-content .updated { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 40px; }
+    .page-content h2 { font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; margin: 32px 0 10px; color: var(--text-primary); }
+    .page-content p  { color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+    .page-content ul { padding-left: 20px; margin-bottom: 16px; }
+    .page-content li { color: var(--text-secondary); line-height: 1.8; margin-bottom: 4px; }
+    .page-content a  { color: var(--accent); }
+    .back-btn { display: inline-flex; align-items: center; gap: 8px; background: var(--accent-light); color: var(--accent); padding: 8px 18px; border-radius: 100px; font-size: 0.88rem; font-weight: 600; margin-bottom: 32px; transition: background 0.2s; }
+    .back-btn:hover { background: var(--accent); color: white; }
+  </style>
+</head>
+<body data-theme="light">
+  <header class="header"><nav class="nav container">
+    <a href="index.html" class="logo"><div class="logo-icon"><svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="var(--accent)"/><path d="M8 16 Q12 8 16 16 Q20 24 24 16" stroke="white" stroke-width="2.5" stroke-linecap="round" fill="none"/><circle cx="8" cy="16" r="2" fill="white"/><circle cx="24" cy="16" r="2" fill="white"/></svg></div><span class="logo-text">VoxCraft <em>AI</em></span></a>
+    <div class="nav-actions"><button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode"><span class="theme-icon sun">☀️</span><span class="theme-icon moon">🌙</span></button></div>
+  </nav></header>
+
+  <main class="page-content">
+    <a href="index.html" class="back-btn">← Back to Home</a>
+    <h1>Terms of Service</h1>
+    <p class="updated">Last updated: January 1, 2025</p>
+
+    <p>Please read these Terms of Service ("Terms") carefully before using VoxCraft AI ("the Service") operated by VoxCraft AI ("us", "we", or "our"). By accessing or using the Service, you agree to be bound by these Terms.</p>
+
+    <h2>1. Acceptance of Terms</h2>
+    <p>By using VoxCraft AI, you confirm that you are at least 13 years of age and agree to these Terms. If you do not agree, please do not use the Service.</p>
+
+    <h2>2. Description of Service</h2>
+    <p>VoxCraft AI provides a free, browser-based text-to-speech conversion tool that allows users to convert typed or pasted text into synthesised audio using the Web Speech API. The Service is provided "as is" without warranties of any kind.</p>
+
+    <h2>3. Acceptable Use</h2>
+    <p>You agree NOT to use VoxCraft AI to:</p>
+    <ul>
+      <li>Convert, reproduce, or distribute copyrighted content without authorisation</li>
+      <li>Generate audio that is defamatory, abusive, threatening, hateful, or illegal</li>
+      <li>Impersonate any person or entity</li>
+      <li>Attempt to interfere with the Service's security or functionality</li>
+      <li>Use automated scripts or bots to access the Service excessively</li>
+      <li>Engage in any activity that violates applicable local, national, or international laws</li>
+    </ul>
+
+    <h2>4. Intellectual Property</h2>
+    <p>The VoxCraft AI name, logo, website design, and all associated content are the intellectual property of VoxCraft AI. The underlying speech synthesis is provided by the browser's native Web Speech API and respective OS voice engines.</p>
+    <p>You retain full ownership of the text you input. You are responsible for ensuring you have the rights to convert any text you submit.</p>
+
+    <h2>5. Disclaimer of Warranties</h2>
+    <p>The Service is provided "as is" and "as available" without any warranty, express or implied. We do not guarantee that the Service will be uninterrupted, error-free, or that voices will be available on all devices or browsers.</p>
+
+    <h2>6. Limitation of Liability</h2>
+    <p>To the maximum extent permitted by law, VoxCraft AI shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use or inability to use the Service.</p>
+
+    <h2>7. Third-Party Advertising</h2>
+    <p>VoxCraft AI displays advertisements via Google AdSense. We are not responsible for the content of third-party ads. Ad interactions are governed by Google's own terms and policies.</p>
+
+    <h2>8. Privacy</h2>
+    <p>Your use of the Service is also governed by our <a href="privacy.html">Privacy Policy</a>, which is incorporated into these Terms by reference.</p>
+
+    <h2>9. Modifications</h2>
+    <p>We reserve the right to modify these Terms at any time. Changes will be effective immediately upon posting. Your continued use of the Service constitutes acceptance of updated Terms.</p>
+
+    <h2>10. Governing Law</h2>
+    <p>These Terms are governed by the laws of India. Any disputes shall be subject to the exclusive jurisdiction of courts in Jammu & Kashmir, India.</p>
+
+    <h2>11. Contact</h2>
+    <p>For questions about these Terms: <a href="mailto:legal@voxcraftai.com">legal@voxcraftai.com</a></p>
+  </main>
+
+  <footer class="footer"><div class="container"><div class="footer-bottom"><p>&copy; <span id="year"></span> VoxCraft AI. All rights reserved.</p></div></div></footer>
+  <div class="toast" id="toast" role="alert" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

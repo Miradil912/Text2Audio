@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ═══════════════════════════════════════
+       SEO META TAGS
+  ═══════════════════════════════════════ -->
+  <title>VoxCraft AI – Free Text to Speech Converter | AI Voice Generator Online</title>
+  <meta name="description" content="VoxCraft AI is a free, fast, and powerful text to speech converter. Convert any text to natural-sounding audio instantly. Supports multiple voices, pitch & speed control. No signup needed." />
+  <meta name="keywords" content="text to speech free, convert text to audio, AI voice generator, text to speech online, TTS converter, free voice generator, speech synthesis, AI text reader, text to audio download, voice converter online" />
+  <meta name="author" content="VoxCraft AI" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://yourdomain.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="VoxCraft AI – Free Text to Speech Converter" />
+  <meta property="og:description" content="Convert text to natural AI voice instantly. Free, fast, no signup required." />
+  <meta property="og:url" content="https://yourdomain.com/" />
+  <meta property="og:image" content="https://yourdomain.com/og-image.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="VoxCraft AI – Free Text to Speech" />
+  <meta name="twitter:description" content="AI-powered text to audio converter. Multiple voices, pitch & speed control." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-theme="light">
+
+  <!-- ═══════════════════════════════════════
+       HEADER / NAVIGATION
+  ═══════════════════════════════════════ -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="logo" aria-label="VoxCraft AI Home">
+        <div class="logo-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="var(--accent)"/>
+            <path d="M8 16 Q12 8 16 16 Q20 24 24 16" stroke="white" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+            <circle cx="8" cy="16" r="2" fill="white"/>
+            <circle cx="24" cy="16" r="2" fill="white"/>
+          </svg>
+        </div>
+        <span class="logo-text">VoxCraft <em>AI</em></span>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Dark Mode Toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark/light mode">
+          <span class="theme-icon sun" aria-hidden="true">☀️</span>
+          <span class="theme-icon moon" aria-hidden="true">🌙</span>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════
+         TOP ADSENSE BANNER
+    ═══════════════════════════════════════ -->
+    <!-- Top AdSense Banner -->
+    <div class="ad-container ad-top" aria-label="Advertisement">
+      <div class="ad-placeholder">
+        <!-- Replace with your AdSense code:
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        -->
+        <span>Advertisement • 728×90</span>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+         HERO / MAIN CONVERTER SECTION
+    ═══════════════════════════════════════ -->
+    <section class="hero" id="home" aria-label="Text to speech converter">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="grid-pattern"></div>
+      </div>
+
+      <div class="container">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span>100% Free · No Signup · Instant</span>
+        </div>
+        <h1 class="hero-title">
+          Convert Text to<br/>
+          <span class="gradient-text">Natural Voice</span> Instantly
+        </h1>
+        <p class="hero-subtitle">
+          Fast, Free &amp; AI-Powered Text-to-Speech Tool — supports multiple voices, languages, pitch &amp; speed control.
+        </p>
+
+        <!-- ─── CONVERTER CARD ─── -->
+        <div class="converter-card" role="region" aria-label="TTS Converter">
+
+          <!-- Textarea + counters -->
+          <div class="input-group">
+            <label for="textInput" class="input-label">Enter your text</label>
+            <div class="textarea-wrapper">
+              <textarea
+                id="textInput"
+                class="text-input"
+                placeholder="Type or paste your text here… e.g. 'Hello! Welcome to VoxCraft AI.'"
+                maxlength="5000"
+                aria-describedby="charCounter wordCounter"
+                spellcheck="true"
+              ></textarea>
+              <div class="textarea-actions">
+                <button class="icon-btn" id="clearBtn" title="Clear text" aria-label="Clear text">✕</button>
+                <button class="icon-btn" id="copyBtn" title="Copy text" aria-label="Copy text to clipboard">⎘</button>
+              </div>
+            </div>
+            <div class="counters" aria-live="polite">
+              <span id="wordCounter">0 words</span>
+              <span id="charCounter">0 / 5000 chars</span>
+            </div>
+          </div>
+
+          <!-- Voice + controls row -->
+          <div class="controls-row">
+            <div class="control-group">
+              <label for="voiceSelect" class="control-label">Voice</label>
+              <select id="voiceSelect" class="select-input" aria-label="Select voice">
+                <option value="">Loading voices…</option>
+              </select>
+            </div>
+
+            <div class="control-group">
+              <label for="speedRange" class="control-label">
+                Speed <span id="speedVal" class="range-val">1.0×</span>
+              </label>
+              <input type="range" id="speedRange" class="range-input" min="0.5" max="2" step="0.1" value="1" aria-label="Speech speed" />
+            </div>
+
+            <div class="control-group">
+              <label for="pitchRange" class="control-label">
+                Pitch <span id="pitchVal" class="range-val">1.0</span>
+              </label>
+              <input type="range" id="pitchRange" class="range-input" min="0" max="2" step="0.1" value="1" aria-label="Speech pitch" />
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="btn-row">
+            <button class="btn btn-primary" id="convertBtn" aria-label="Convert text to speech">
+              <span class="btn-icon" aria-hidden="true">▶</span>
+              Convert &amp; Play
+            </button>
+            <button class="btn btn-secondary" id="pauseBtn" aria-label="Pause or resume speech" disabled>
+              <span class="btn-icon" aria-hidden="true">⏸</span>
+              Pause
+            </button>
+            <button class="btn btn-secondary" id="stopBtn" aria-label="Stop speech" disabled>
+              <span class="btn-icon" aria-hidden="true">⏹</span>
+              Stop
+            </button>
+            <button class="btn btn-accent" id="downloadBtn" aria-label="Download audio" disabled>
+              <span class="btn-icon" aria-hidden="true">⬇</span>
+              Download
+            </button>
+          </div>
+
+          <!-- Progress / Waveform visualizer -->
+          <div class="audio-visualizer" id="audioVisualizer" aria-hidden="true">
+            <div class="wave-bar"></div><div class="wave-bar"></div>
+            <div class="wave-bar"></div><div class="wave-bar"></div>
+            <div class="wave-bar"></div><div class="wave-bar"></div>
+            <div class="wave-bar"></div><div class="wave-bar"></div>
+            <div class="wave-bar"></div><div class="wave-bar"></div>
+            <div class="wave-bar"></div><div class="wave-bar"></div>
+          </div>
+
+          <!-- Loading spinner -->
+          <div class="loading-overlay" id="loadingOverlay" hidden aria-live="assertive" aria-label="Processing…">
+            <div class="spinner" aria-hidden="true"></div>
+            <span>Processing…</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         FEATURES SECTION
+    ═══════════════════════════════════════ -->
+    <section class="features" id="features" aria-label="Features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Why VoxCraft?</span>
+          <h2 class="section-title">Everything you need, nothing you don't</h2>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card" data-delay="0">
+            <div class="feature-icon" aria-hidden="true">⚡</div>
+            <h3 class="feature-title">Lightning Fast</h3>
+            <p class="feature-desc">Convert any text to speech in under a second. Powered by the browser's native Speech Synthesis API — no server lag.</p>
+          </article>
+
+          <article class="feature-card" data-delay="100">
+            <div class="feature-icon" aria-hidden="true">🎙️</div>
+            <h3 class="feature-title">Multiple Voices</h3>
+            <p class="feature-desc">Choose from dozens of natural voices across languages and accents. Perfect for English, Hindi, Spanish, French &amp; more.</p>
+          </article>
+
+          <article class="feature-card" data-delay="200">
+            <div class="feature-icon" aria-hidden="true">🆓</div>
+            <h3 class="feature-title">Completely Free</h3>
+            <p class="feature-desc">No account. No subscription. No hidden fees. Just paste your text and hit Convert — forever free for basic use.</p>
+          </article>
+
+          <article class="feature-card" data-delay="300">
+            <div class="feature-icon" aria-hidden="true">💾</div>
+            <h3 class="feature-title">Download Audio</h3>
+            <p class="feature-desc">Save your generated speech as an audio file directly to your device. Great for podcasts, presentations &amp; e-learning.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         HOW IT WORKS
+    ═══════════════════════════════════════ -->
+    <section class="how-it-works" aria-label="How it works">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Simple Process</span>
+          <h2 class="section-title">3 steps to perfect audio</h2>
+        </div>
+        <div class="steps-row">
+          <div class="step">
+            <div class="step-number" aria-hidden="true">01</div>
+            <h3>Paste Your Text</h3>
+            <p>Type or paste any text — articles, scripts, books, emails — up to 5,000 characters.</p>
+          </div>
+          <div class="step-arrow" aria-hidden="true">→</div>
+          <div class="step">
+            <div class="step-number" aria-hidden="true">02</div>
+            <h3>Choose Voice &amp; Settings</h3>
+            <p>Select a voice, adjust speed and pitch to match your desired tone and style.</p>
+          </div>
+          <div class="step-arrow" aria-hidden="true">→</div>
+          <div class="step">
+            <div class="step-number" aria-hidden="true">03</div>
+            <h3>Convert &amp; Download</h3>
+            <p>Hit Convert to hear your audio instantly, then download it to your device.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         BOTTOM ADSENSE BANNER
+    ═══════════════════════════════════════ -->
+    <!-- Bottom AdSense Banner -->
+    <div class="ad-container ad-bottom" aria-label="Advertisement">
+      <div class="ad-placeholder">
+        <!-- Replace with your AdSense code:
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        -->
+        <span>Advertisement • 728×90</span>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="logo" aria-label="VoxCraft AI">
+            <div class="logo-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+                <rect width="32" height="32" rx="8" fill="var(--accent)"/>
+                <path d="M8 16 Q12 8 16 16 Q20 24 24 16" stroke="white" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                <circle cx="8" cy="16" r="2" fill="white"/>
+                <circle cx="24" cy="16" r="2" fill="white"/>
+              </svg>
+            </div>
+            <span class="logo-text">VoxCraft <em>AI</em></span>
+          </a>
+          <p class="footer-tagline">Turn words into voice — instantly.</p>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="about.html">About</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="mailto:hello@voxcraftai.com">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> VoxCraft AI. All rights reserved.</p>
+        <p class="footer-note">Made with ♥ for creators worldwide</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="alert" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
